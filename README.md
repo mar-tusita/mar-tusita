@@ -1,7 +1,7 @@
 がが
 
 - C言語で書かれたソースコードの2038年問題をASTを用いた静的解析で検出するツール、[y2038detect](https://github.com/mar-tusita/y2038detect)をとりあえず作りました。「ぜひ皆さんお使いください」と言うにはまだまだ不十分な点は多いのですが、「ずたぼろじゃねえの」って感じでもなく、とりあえず動きますね使えますね、くらいにはなっています。中身の話は[SIGSS 2026年12月研究会](https://ken.ieice.org/ken/paper/20261210q2Aw/)で話します。
-  - 現在はv0.9.5です。SIGSS 2026年12月研究会で話をした版（v0.9.4）のbugfixです。 
+  - 現在はv0.9.5.1です（コードは0.9.5と同じ、0.9.5で動かした実験結果がついてくる版）。SIGSS 2026年12月研究会で話をした版（v0.9.4）のbugfixです。 
   - DOIも一応取ってみました: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24271688.svg)](https://doi.org/10.5281/zenodo.24271688)
 - [scholist](https://github.com/mar-tusita/scholist)は現状alpha release位、最低限変なことが起きずに使えるくらいにはなっている、はず。FeaturesというよりはUXまわりが全然鍛えられてないので、そのへんが現状の課題（JSONファイルを人間が書く、のはなんとかしたいけど、さてどうしましょう）。
 - pLaTeX卒業したいな、と思ったので、[情報処理学会のスタイルファイルをLuaLaTeX対応](https://mar-tusita.github.io/ipsj-lualatex/)させてみました。なんか変だった、とか、IPSJ側のスタイルファイルが更新された、とかがあれば教えてください。
