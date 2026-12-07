@@ -41,7 +41,7 @@ def fetch_events():
 
         parsed.append((start_d, end_d, summary, location))
 
-    parsed.sort(key=lambda x: (x[0], x[1]))
+    parsed.sort(key=lambda x: (x[0], x[1], x[2]))
     return parsed[:MAX_EVENTS]
 
 def format_markdown(events):
