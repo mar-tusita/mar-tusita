@@ -22,6 +22,8 @@
 - **2026/12/18 (Fri)**: 【締切】JSSST「ソフトウェア論文」特集 投稿締切
 <!-- CALENDAR:END -->
 
+これ以降の予定は[Google Calendar](https://calendar.google.com/calendar/embed?src=399fd7c5e87af04d741237e3c7c32a26970d6b4ada90dfdbea5441b024e141ad%40group.calendar.google.com&ctz=Asia%2FTokyo&mode=agenda)にあります。
+
 <!--
 ### Hi there 👋
 
