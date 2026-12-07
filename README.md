@@ -6,6 +6,9 @@
 - [scholist](https://github.com/mar-tusita/scholist)は現状alpha release位、最低限変なことが起きずに使えるくらいにはなっている、はず。FeaturesというよりはUXまわりが全然鍛えられてないので、そのへんが現状の課題（JSONファイルを人間が書く、のはなんとかしたいけど、さてどうしましょう）。
 - pLaTeX卒業したいな、と思ったので、[情報処理学会のスタイルファイルをLuaLaTeX対応](https://mar-tusita.github.io/ipsj-lualatex/)させてみました。なんか変だった、とか、IPSJ側のスタイルファイルが更新された、とかがあれば教えてください。
 - 世の中たくさんあるのは理解してますが、単に私の需要を満たしたかったので、[情報処理学会LaTeXスタイルファイル](https://github.com/mar-tusita/ipsj-platex)と[IEICE 和文論文用LaTeXスタイルファイル](https://github.com/mar-tusita/ieicej-platex)と[IEICE 英文論文用LaTeXスタイルファイル](https://github.com/mar-tusita/ieice-platex)のテンプレートリポジトリを作ってあります。他とちょっとだけ違うのは、TeX Live 2026動作確認済latexmkrcつき、なのでそのままOverleafに持っていって使ってもいい、はず。
+- 昔GistいまNotion上にある小ネタ
+  - [Windows上でVSCodeを使うLaTeX環境の構築](https://matusita.notion.site/Windows-VSCode-LaTeX-394560f65725807f8218e830f5e532ce): あんまり見たことない気がするんですけど、WSLでコンテナ叩いてLaTeXコンパイルさせる＋エディタとしてのVSCode、で案外まともな環境は低コストで作れる、ってはなし。
+  - [LaTeXコンパイルできるGitHub Actions](https://matusita.notion.site/LaTeX-GitHub-Actions-394560f657258022b33fe70953971a87?pvs=74): 2回遠回りしながら、手元にLaTeXコンパイル環境がなくてもGitHub Actionsでなんとかしたい、ってはなし。
 
 <!--
 ### Hi there 👋
