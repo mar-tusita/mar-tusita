@@ -1,5 +1,7 @@
 がが
 
+# 最近の活動
+
 - C言語で書かれたソースコードの2038年問題をASTを用いた静的解析で検出するツール、[y2038detect](https://github.com/mar-tusita/y2038detect)をとりあえず作りました。「ぜひ皆さんお使いください」と言うにはまだまだ不十分な点は多いのですが、「ずたぼろじゃねえの」って感じでもなく、とりあえず動きますね使えますね、くらいにはなっています。中身の話は[SIGSS 2026年12月研究会](https://ken.ieice.org/ken/paper/20261210q2Aw/)で話します。
   - 現在はv0.9.5.1です（コードは0.9.5と同じ、0.9.5で動かした実験結果がついてくる版）。SIGSS 2026年12月研究会で話をした版（v0.9.4）のbugfixです。 
   - DOIも一応取ってみました: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24271688.svg)](https://doi.org/10.5281/zenodo.24271688)
@@ -9,6 +11,11 @@
 - 昔GistいまNotion上にある小ネタ
   - [Windows上でVSCodeを使うLaTeX環境の構築](https://matusita.notion.site/Windows-VSCode-LaTeX-394560f65725807f8218e830f5e532ce): あんまり見たことない気がするんですけど、WSLでコンテナ叩いてLaTeXコンパイルさせる＋エディタとしてのVSCode、で案外まともな環境は低コストで作れる、ってはなし。
   - [LaTeXコンパイルできるGitHub Actions](https://matusita.notion.site/LaTeX-GitHub-Actions-394560f657258022b33fe70953971a87?pvs=74): 2回遠回りしながら、手元にLaTeXコンパイル環境がなくてもGitHub Actionsでなんとかしたい、ってはなし。
+
+# Updoming SE events
+
+<!-- CALENDAR:START -->
+<!-- CALENDAR:END -->
 
 <!--
 ### Hi there 👋
