@@ -12,7 +12,7 @@
   - [Windows上でVSCodeを使うLaTeX環境の構築](https://matusita.notion.site/Windows-VSCode-LaTeX-394560f65725807f8218e830f5e532ce): あんまり見たことない気がするんですけど、WSLでコンテナ叩いてLaTeXコンパイルさせる＋エディタとしてのVSCode、で案外まともな環境は低コストで作れる、ってはなし。
   - [LaTeXコンパイルできるGitHub Actions](https://matusita.notion.site/LaTeX-GitHub-Actions-394560f657258022b33fe70953971a87?pvs=74): 2回遠回りしながら、手元にLaTeXコンパイル環境がなくてもGitHub Actionsでなんとかしたい、ってはなし。
 
-# Updoming SE events
+# Upcoming SE events
 
 <!-- CALENDAR:START -->
 - **2026/12/07 (Mon) - 12/10 (Thu)**: 【開催】APSEC 2026 (33rd Asia-Pacific Software Engineering Conference) （Bali, Indonesia）
