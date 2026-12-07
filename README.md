@@ -15,6 +15,11 @@
 # Updoming SE events
 
 <!-- CALENDAR:START -->
+- **2026/12/07 (Mon) - 12/10 (Thu)**: 【開催】APSEC 2026 (33rd Asia-Pacific Software Engineering Conference) （Bali, Indonesia）
+- **2026/12/08 (Tue)**: 【締切】IPSJ Journal特集 “Applications and the internet” (COMPSAC 2026連携) 投稿締切
+- **2026/12/10 (Thu) - 12/11 (Fri)**: 【開催】SIGSS 2026年12月研究会（ソフトウェアサイエンス研究会） （高知工科大学 永国寺キャンパス 地域連携棟 2階 B205室）
+- **2026/12/18 (Fri)**: 【締切】MSR 2027 Industry Track / Mining Challenge abstract 締切
+- **2026/12/18 (Fri)**: 【締切】JSSST「ソフトウェア論文」特集 投稿締切
 <!-- CALENDAR:END -->
 
 <!--
