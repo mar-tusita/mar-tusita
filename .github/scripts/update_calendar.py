@@ -8,7 +8,7 @@ import recurring_ical_events
 
 ICAL_URL = os.environ["ICAL_URL"]
 README_PATH = "README.md"
-MAX_EVENTS = 5
+MAX_EVENTS = 10
 TZ = ZoneInfo("Asia/Tokyo")
 
 def fetch_events():
