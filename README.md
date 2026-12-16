@@ -16,7 +16,6 @@
 # Upcoming SE events
 
 <!-- CALENDAR:START -->
-- **2026/12/15 (Tue)**: 【締切】SANER 2027 Workshops & Tutorials（Tutorials）投稿締切 （Richmond, Virginia, USA）
 - **2026/12/18 (Fri)**: 【締切】ICPC 2027 Replications and Negative Results (RENE) 論文締切 （Dublin, Ireland）
 - **2026/12/18 (Fri)**: 【締切】JSSST「ソフトウェア論文」特集 投稿締切
 - **2026/12/18 (Fri)**: 【締切】MSR 2027 Industry Track / Mining Challenge abstract 締切
@@ -26,6 +25,7 @@
 - **2027/01/08 (Fri)**: 【締切】ISSTA 2027 abstract締切
 - **2027/01/08 (Fri)**: 【締切】SIGSS 2027年3月研究会 発表申込締切
 - **2027/01/08 (Fri) - 01/09 (Sat)**: 【開催】SIGSE ウィンターワークショップ2027・イン・姫路 （姫路商工会議所）
+- **2027/01/11 (Mon)**: 【締切】ISSTA 2027 論文締切
 <!-- CALENDAR:END -->
 
 これ以降の予定は[Google Calendar](https://calendar.google.com/calendar/embed?src=399fd7c5e87af04d741237e3c7c32a26970d6b4ada90dfdbea5441b024e141ad%40group.calendar.google.com&ctz=Asia%2FTokyo&mode=agenda)にあります。
