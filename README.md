@@ -13,7 +13,7 @@
   - [Windows上でVSCodeを使うLaTeX環境の構築](https://matusita.notion.site/Windows-VSCode-LaTeX-394560f65725807f8218e830f5e532ce): あんまり見たことない気がするんですけど、WSLでコンテナ叩いてLaTeXコンパイルさせる＋エディタとしてのVSCode、で案外まともな環境は低コストで作れる、ってはなし。
   - [LaTeXコンパイルできるGitHub Actions](https://matusita.notion.site/LaTeX-GitHub-Actions-394560f657258022b33fe70953971a87?pvs=74): 2回遠回りしながら、手元にLaTeXコンパイル環境がなくてもGitHub Actionsでなんとかしたい、ってはなし。
 
-# Upcoming SE events
+# Upcoming Software Engineering Events
 
 <!-- CALENDAR:START -->
 - **2026/12/22 (Tue)**: 【締切】AIware 2027 FSE–AIware Joint Competition 提案締切
