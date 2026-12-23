@@ -16,7 +16,6 @@
 # Upcoming Software Engineering Events
 
 <!-- CALENDAR:START -->
-- **2026/12/22 (Tue)**: 【締切】AIware 2027 FSE–AIware Joint Competition 提案締切
 - **2026/12/23 (Wed)**: 【締切】MSR 2027 Mining Challenge 論文締切
 - **2026/12/23 (Wed)**: 【締切】SIGSE ウィンターワークショップ2027 参加申込締切（事前申込価格）
 - **2027/01/05 (Tue)**: 【締切】ICSE 2027 SE in the Global South (SEiGS) 投稿締切 （Dublin, Ireland）
@@ -26,6 +25,7 @@
 - **2027/01/11 (Mon)**: 【締切】ISSTA 2027 論文締切
 - **2027/01/12 (Tue)**: 【締切】SERA 2027 Workshop/Special Session 提案締切 （Las Vegas, NV, USA）
 - **2027/01/13 (Wed)**: 【締切】第225回SIGSE研究発表会 発表申込締切
+- **2027/01/16 (Sat)**: 【締切】ICPC 2027 Journal First 締切 （Dublin, Ireland）
 <!-- CALENDAR:END -->
 
 これ以降の予定は[Google Calendar](https://calendar.google.com/calendar/embed?src=399fd7c5e87af04d741237e3c7c32a26970d6b4ada90dfdbea5441b024e141ad%40group.calendar.google.com&ctz=Asia%2FTokyo&mode=agenda)にあります。
