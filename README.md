@@ -16,15 +16,15 @@
 # Upcoming Software Engineering Events
 
 <!-- CALENDAR:START -->
-- **2026/12/23 (Wed)**: 【締切】MSR 2027 Mining Challenge 論文締切
-- **2026/12/23 (Wed)**: 【締切】SIGSE ウィンターワークショップ2027 参加申込締切（事前申込価格）
 - **2027/01/05 (Tue)**: 【締切】ICSE 2027 SE in the Global South (SEiGS) 投稿締切 （Dublin, Ireland）
 - **2027/01/08 (Fri)**: 【締切】ISSTA 2027 abstract締切
 - **2027/01/08 (Fri)**: 【締切】SIGSS 2027年3月研究会 発表申込締切
 - **2027/01/08 (Fri) - 01/09 (Sat)**: 【開催】SIGSE ウィンターワークショップ2027・イン・姫路 （姫路商工会議所）
 - **2027/01/11 (Mon)**: 【締切】ISSTA 2027 論文締切
 - **2027/01/12 (Tue)**: 【締切】SERA 2027 Workshop/Special Session 提案締切 （Las Vegas, NV, USA）
+- **2027/01/13 (Wed)**: 【締切】ICST 2027 Education / New Ideas and Emerging Results (NIER) 投稿締切
 - **2027/01/13 (Wed)**: 【締切】第225回SIGSE研究発表会 発表申込締切
+- **2027/01/15 (Fri)**: 【締切】ICST 2027 Challenge Competition Track Participant 投稿締切
 - **2027/01/16 (Sat)**: 【締切】ICPC 2027 Journal First 締切 （Dublin, Ireland）
 <!-- CALENDAR:END -->
 
